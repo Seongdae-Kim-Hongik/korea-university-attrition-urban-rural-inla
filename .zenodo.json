@@ -1,0 +1,12 @@
+{
+  "title": "Analysis code: Urban-rural stratified and Bayesian spatiotemporal analysis of university student attrition in South Korea (2015-2025)",
+  "description": "Analysis code (R-INLA beta-binomial BYM2+RW1, urban-rural stratified models, sensitivity suite, and figure scripts) for university attrition in South Korea (2015-2025). Code only; no raw data included.",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Kim, Seongdae",
+      "affiliation": "SNU College, Seoul National University"
+    }
+  ]
+}
